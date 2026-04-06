@@ -1,0 +1,93 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.cabecalho {
+    color: #ffff;
+    background-color: rgb(41, 25, 98);
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.cabecalho h1 {
+    font-size: 15px;
+}
+
+.main-principal {
+    background-color: #1a1a1a;
+    min-height: calc(100vh - 110px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 5%;
+}
+
+.destaque {
+    display: flex;
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 20px;
+    background-color: #2a2a2a;
+}
+
+.foto-grande {
+    height: 220px;
+    width: 320px;
+}
+
+.destaque-info {
+    background-color: #9e9e9e;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 15px;
+    flex: 1;
+}
+
+.destaque-info h2 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.destaque-info p {
+    font-size: 15px;
+    color: #ffffff;
+}
+
+.grade-filmes {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 700px;
+    justify-content: flex-start;
+    
+}
+
+.foto-pequena {
+    width: 155px;
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+        
+.rodape {
+    background-color: rgb(41, 25, 98);
+    color: #ffff;
+    padding: 20px 5%;
+    text-align: end;
+    font-size: 0.85rem;
+}
+
+.rodape p{
+    margin-top: 5px;
+}
